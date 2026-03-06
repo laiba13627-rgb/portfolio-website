@@ -1,0 +1,40 @@
+═══════════════════════════════════════════════════════════
+HOW TO ADD YOUR PROFESSIONAL PORTRAIT IMAGE
+═══════════════════════════════════════════════════════════
+
+STEP 1: Save the Image
+───────────────────────
+1. Right-click on the image you want to use
+2. Select "Save image as..." or "Download image"
+3. Save it to your computer (Desktop or Downloads folder)
+
+STEP 2: Add to Project
+──────────────────────
+1. Open File Explorer
+2. Navigate to: C:\portfolio-web\portfolio-website\public\
+3. Copy your saved image file
+4. Paste it into the public folder
+5. RENAME the file to: girl.jpg
+   (Important: The name must be exactly "girl.jpg")
+
+STEP 3: Refresh Browser
+───────────────────────
+1. Go to your website: http://localhost:3000
+2. Press Ctrl + F5 to hard refresh
+3. Your image will appear automatically!
+
+═══════════════════════════════════════════════════════════
+SUPPORTED FILE FORMATS:
+- .jpg or .jpeg (recommended)
+- .png
+- .webp
+
+The image will automatically:
+✓ Show half the face (centered)
+✓ Display in circular frame
+✓ Have colorful animated borders
+═══════════════════════════════════════════════════════════
+
+
+
+

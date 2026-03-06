@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Network Animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Spinning animations for colorful borders */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-slow-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+.animate-spin-slow-reverse {
+  animation: spin-slow-reverse 10s linear infinite;
+}
+
+/* Glass background animation */
+@keyframes glass-float {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.5;
+  }
+  25% {
+    transform: translate(2%, -2%) scale(1.02);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate(-2%, 2%) scale(0.98);
+    opacity: 0.55;
+  }
+  75% {
+    transform: translate(-1%, -1%) scale(1.01);
+    opacity: 0.6;
+  }
+}
+
+@keyframes glass-float-slow {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  33% {
+    transform: translate(15%, 8%);
+  }
+  66% {
+    transform: translate(-10%, -12%);
+  }
+}
+
+@keyframes glass-pulse {
+  0%, 100% {
+    opacity: 0.4;
+    filter: blur(40px);
+  }
+  50% {
+    opacity: 0.7;
+    filter: blur(60px);
+  }
+}
+
+.animate-glass-float {
+  animation: glass-float 12s ease-in-out infinite;
+}
+
+.animate-glass-float-slow {
+  animation: glass-float-slow 18s ease-in-out infinite;
+}
+
+.animate-glass-pulse {
+  animation: glass-pulse 8s ease-in-out infinite;
+}
+
+/* Moving lines in glass - website colors (seamless scroll) */
+@keyframes line-move-x {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes line-move-y {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+.animate-line-x { animation: line-move-x 18s linear infinite; }
+.animate-line-y { animation: line-move-y 22s linear infinite; }
+
+/* Text animations - home page */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out both;
+}
+
+.animate-text-gradient {
+  background-size: 200% auto;
+  animation: gradient-shift 4s ease-in-out infinite;
+}
